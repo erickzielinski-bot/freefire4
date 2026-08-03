@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Fire - Informações Básicas</title>
+
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+
+    background: linear-gradient(135deg, #1b1b1b, #ff8c00);
+
+    background-size: 200% 200%;
+
+    animation: fundo 8s infinite alternate;
+
+    padding: 40px;
+
+    transition: 0.5s;
+
+}
+
+
+
+@keyframes fundo {
+
+    from {
+        background-position: left;
+    }
+
+    to {
+        background-position: right;
+    }
+
+}
+
+
+
+/* CAIXA PRINCIPAL */
+
+
+main {
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.18);
+
+
+    animation: aparecer 1s;
+
+    transition: 0.5s;
+
+}
+
+
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+
+
+header {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+h1 {
+
+    color: #ff7300;
+
+    font-size: 45px;
+
+}
+
+
+
+h2 {
+
+    color: #333;
+
+    border-left: 6px solid #ff7300;
+
+    padding-left: 10px;
+
+    margin-bottom: 10px;
+
+}
+
+
+
+p {
+
+    color: #555;
+
+    line-height: 1.7;
+
+}
+
+
+
+/* BOTÃO DE TEMA */
+
+
+.tema {
+
+    position: fixed;
+
+    top: 20px;
+
+    right: 20px;
+
+
+    background: #ff7300;
+
+    color: white;
+
+
+    border: none;
+
+
+    padding: 12px 18px;
+
+
+    border-radius: 20px;
+
+
+    cursor: pointer;
+
+
+    font-size: 17px;
+
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.25);
+
+
+    transition: 0.3s;
+
+}
+
+
+
+.tema:hover {
+
+    transform: scale(1.1);
+
+}
+
+
+
+
+/* CARDS */
+
+
+.conteudo {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+
+}
+
+
+
+.card {
+
+    background: white;
+
+
+    padding: 20px;
+
+
+    border-radius: 15px;
+
+
+    box-shadow:
+    0 4px 12px rgba(0,0,0,0.12);
+
+
+    transition: 0.3s;
+
+}
+
+
+
+.card:hover {
+
+    transform: translateY(-8px);
+
+
+    box-shadow:
+    0 12px 25px rgba(255,115,0,0.25);
+
+}
+
+
+
+
+
+/* REAÇÕES */
+
+
+.reacoes {
+
+    margin-top: 40px;
+
+
+    text-align: center;
+
+
+    background: #fff3e0;
+
+
+    padding: 25px;
+
+
+    border-radius: 15px;
+
+
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.10);
+
+}
+
+
+
+.reacoes h2 {
+
+    border: none;
+
+}
+
+
+
+.reacoes button {
+
+
+    font-size: 35px;
+
+
+    border: none;
+
+
+    background: white;
+
+
+    border-radius: 50%;
+
+
+    padding: 12px;
+
+
+    margin: 10px;
+
+
+    cursor: pointer;
+
+
+    transition: 0.3s;
+
+
+
+    box-shadow:
+    0 5px 12px rgba(0,0,0,0.15);
+
+}
+
+
+
+.reacoes button:hover {
+
+
+    transform: scale(1.2);
+
+
+    box-shadow:
+    0 8px 18px rgba(255,115,0,0.35);
+
+}
+
+
+
+
+.clicado {
+
+    animation: pular 0.5s;
+
+}
+
+
+
+@keyframes pular {
+
+    50% {
+
+        transform: translateY(-20px) scale(1.4);
+
+    }
+
+}
+
+
+
+
+#resultado {
+
+    margin-top: 15px;
+
+    color: #ff7300;
+
+    font-weight: bold;
+
+}
+
+
+
+/* FONTES */
+
+
+.fontes {
+
+    margin-top: 30px;
+
+
+    padding: 20px;
+
+
+    background: #f5f5f5;
+
+
+    border-radius: 15px;
+
+
+}
+
+
+
+.fontes a {
+
+    color: #ff7300;
+
+}
+/* MODO ESCURO */
+
+
+.dark {
+
+    background: linear-gradient(135deg,#000,#333);
+
+}
+
+
+
+.dark main {
+
+    background:#222;
+
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.5);
+
+}
+
+
+
+.dark h2 {
+
+    color:white;
+
+}
+
+
+
+.dark p {
+
+    color:#ddd;
+
+}
+
+
+
+.dark .card {
+
+    background:#333;
+
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.4);
+
+}
+
+
+
+.dark .reacoes {
+
+    background:#333;
+
+}
+
+
+
+.dark .fontes {
+
+    background:#111;
+
+}
+
+
+
+footer {
+
+    text-align:center;
+
+    margin-top:30px;
+
+    color:#777;
+
+}
+
+
+
+@media(max-width:700px){
+
+    .conteudo {
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<button class="tema" id="botaoTema" onclick="modoEscuro()">
+
+🌙 Modo escuro
+
+</button>
+
+
+
+<main>
+
+
+<header>
+
+<h1>Free Fire</h1>
+
+<p>
+Conheça as principais informações sobre um dos jogos mobile mais populares do mundo.
+</p>
+
+</header>
+
+
+
+
+<div class="conteudo">
+
+
+
+<section class="card">
+
+<h2>O que é o Free Fire?</h2>
+
+<p>
+
+Free Fire é um jogo eletrônico do gênero Battle Royale,
+desenvolvido pela Garena e lançado em 2017. Disponível para
+Android e iOS, o jogo conquistou milhões de jogadores ao redor
+do mundo.
+
+</p>
+
+</section>
+
+
+
+
+<section class="card">
+
+<h2>Como funciona o jogo?</h2>
+
+<p>
+
+Em cada partida, até 50 jogadores são lançados em uma ilha.
+O objetivo é encontrar armas, equipamentos e recursos para
+sobreviver enquanto enfrentam outros jogadores. A área segura
+diminui com o tempo, tornando as partidas mais desafiadoras.
+
+</p>
+
+</section>
+
+
+
+
+
+<section class="card">
+
+<h2>Personagens e modos de jogo</h2>
+
+<p>
+
+O jogo possui diversos personagens com habilidades especiais,
+além de modos como partidas ranqueadas, Contra Squad e eventos
+especiais.
+
+</p>
+
+</section>
+
+
+
+
+
+<section class="card">
+
+<h2>Cenário competitivo</h2>
+
+<p>
+
+Free Fire possui campeonatos nacionais e internacionais e recebe
+atualizações frequentes com novos personagens, mapas, armas e eventos.
+
+</p>
+
+</section>
+
+
+
+
+
+<section class="card">
+
+<h2>Conclusão</h2>
+
+<p>
+
+Gratuito para baixar, Free Fire oferece diversão para milhões
+de jogadores e conta com compras opcionais para personalizar
+a experiência dentro do jogo.
+
+</p>
+
+</section>
+
+
+
+</div>
+
+
+
+
+
+
+<section class="reacoes">
+
+
+<h2>Qual sua reação ao Free Fire?</h2>
+
+
+
+<button onclick="reagir('🔥',this)">🔥</button>
+
+<button onclick="reagir('❤️',this)">❤️</button>
+
+<button onclick="reagir('😎',this)">😎</button>
+
+<button onclick="reagir('🎮',this)">🎮</button>
+
+
+
+<p id="resultado">
+
+Nenhuma reação ainda.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+<section class="fontes">
+
+
+<h2>Fontes</h2>
+
+
+<p>
+
+Informações baseadas no site oficial do Free Fire:
+
+<a href="https://ff.garena.com/pt/" target="_blank">
+
+Garena Free Fire
+
+</a>
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+<footer>
+
+<p>
+
+© 2026 - Página criada para fins educativos.
+
+</p>
+
+</footer>
+
+
+
+</main>
+
+
+
+
+
+
+
+<script>
+
+
+let reacoes = {
+
+"🔥":0,
+
+"❤️":0,
+
+"😎":0,
+
+"🎮":0
+
+};
+
+
+
+
+
+function reagir(emoji,botao){
+
+
+reacoes[emoji]++;
+
+
+
+botao.classList.add("clicado");
+
+
+
+setTimeout(()=>{
+
+
+botao.classList.remove("clicado");
+
+
+},500);
+
+
+
+
+
+document.getElementById("resultado").innerHTML =
+
+
+"🔥 " + reacoes["🔥"] +
+
+" | ❤️ " + reacoes["❤️"] +
+
+" | 😎 " + reacoes["😎"] +
+
+" | 🎮 " + reacoes["🎮"];
+
+
+
+}
+
+
+
+
+
+
+
+function modoEscuro(){
+
+
+document.body.classList.toggle("dark");
+
+
+
+let botao = document.getElementById("botaoTema");
+
+
+
+if(document.body.classList.contains("dark")){
+
+
+botao.innerHTML="☀️ Modo claro";
+
+
+}
+
+else {
+
+
+botao.innerHTML="🌙 Modo escuro";
+
+
+}
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
